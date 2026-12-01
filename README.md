@@ -124,6 +124,7 @@ APIs that will make requests to your system about an event.
 - [Pusher](https://pusher.com) - [docs](https://pusher.com/docs/webhooks)
 - [Raygun](https://raygun.com) - [docs](https://raygun.com/docs/integrations/webhooks)
 - [Recurly](https://recurly.com) - [docs](https://dev.recurly.com/page/webhooks)
+- [Revenue Scout](https://revenuescout.ai/integrations/receiver-examples/setup.md) - Sends signed sales events to customer-owned HTTPS webhook receivers.
 - [Segment](https://segment.com) - [docs](https://segment.com/docs/integrations/webhooks/)
 - [SendGrid](https://sendgrid.com/) - [docs](https://sendgrid.com/docs/API_Reference/Webhooks/index.html)
 - [Shippable](https://shippable.com/) - [docs](http://docs.shippable.com/ci_configure/#event-triggers)
