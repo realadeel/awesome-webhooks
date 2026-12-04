@@ -35,6 +35,7 @@ Tutorials, guides, articles about using webhooks.
 - [CloudEvents event data specification](https://cloudevents.io/)
 - [EEP (Entity Engagement Protocol)](https://eep.dev/)
 - [Webhook Provider Reference](https://anyhook.net/providers) - Response budgets, retry schedules and signature schemes for 18 providers, with a primary source per row.
+- [Webhook Signature Schemes Compared](https://cascadehook.com/tools/webhook-signature-comparison) - How Stripe, GitHub, Shopify, Slack, and Standard Webhooks sign their requests, side by side.
 
 ## Outgoing
 
