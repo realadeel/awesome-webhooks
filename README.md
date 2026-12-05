@@ -137,6 +137,7 @@ APIs that will make requests to your system about an event.
 - [Status Page](https://statuspage.io) - [docs](https://help.statuspage.io/knowledge_base/topics/webhook-notifications)
 - [Strava](http://strava.com/) - [docs](http://strava.github.io/api/partner/v3/events/)
 - [Stripe](https://stripe.com/) - [docs](https://stripe.com/docs/webhooks)
+- [Taskade](https://www.taskade.com/) - [docs](https://www.taskade.com/docs/guides/webhooks)
 - [Teamwork](https://www.teamwork.com/) - [docs](http://developer.teamwork.com/webhooksapi)
 - [Telegram](https://telegram.org/) - [docs](https://core.telegram.org/bots/api#getting-updates)
 - [Telerivet](https://telerivet.com/) - [docs](https://telerivet.com/api/webhook)
