@@ -234,3 +234,4 @@ Resources for API providers and consumers of webhooks.
 - [WebReducer](https://hookreducer.com/) - Inbound webhook queue.
 - [Zeplo](https://www.zeplo.io/) - [docs](https://www.zeplo.io/docs/intro) - Add retry, delay, queue, and schedule to your HTTP requests.
 - [Zurl](http://github.com/fanout/zurl) - HTTP client worker with ZeroMQ interface.
+- [Webhook Toolkit](https://webhook-toolkit.com/) - Public webhook URL without signup to inspect headers and body, validate signatures, and replay requests to localhost with a CLI.
