@@ -234,3 +234,4 @@ Resources for API providers and consumers of webhooks.
 - [WebReducer](https://hookreducer.com/) - Inbound webhook queue.
 - [Zeplo](https://www.zeplo.io/) - [docs](https://www.zeplo.io/docs/intro) - Add retry, delay, queue, and schedule to your HTTP requests.
 - [Zurl](http://github.com/fanout/zurl) - HTTP client worker with ZeroMQ interface.
+- [webhook-hmac-verifier](https://github.com/AIToolcast/webhook-hmac-verifier) - Zero-dependency MIT CLI & client-side browser tool to verify Stripe, Shopify, GitHub, and generic HMAC-SHA256 signatures, diagnose raw-body vs parsed-JSON mismatches, and export constant-time verification code.
