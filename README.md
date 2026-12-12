@@ -35,6 +35,7 @@ Tutorials, guides, articles about using webhooks.
 - [CloudEvents event data specification](https://cloudevents.io/)
 - [EEP (Entity Engagement Protocol)](https://eep.dev/)
 - [Webhook Provider Reference](https://anyhook.net/providers) - Response budgets, retry schedules and signature schemes for 18 providers, with a primary source per row.
+- [Test duplicate order webhook events before release](https://proofskiff.com/test-webhook-retries-duplicate-order-events/) - Three staging scenarios for checking order, inventory, and fulfillment records after duplicate or out-of-order events.
 
 ## Outgoing
 
