@@ -219,6 +219,7 @@ Resources for API providers and consumers of webhooks.
 - [Ultrahook](http://www.ultrahook.com/) - Receive webhooks on localhost.
 - [Vedika API](https://vedika.io) - Vedic astrology API with webhook support.
 - [WebhookApp](https://webhookapp.com/) - Test, debug, proxy, and replay webhooks.
+- [Webhook Inbox & Replay by Tacko](https://webhooks.tacko.io/) - Create an inbox to capture and inspect webhook payloads, then replay selected requests to a test endpoint. Free tier available.
 - [WebhookInbox](http://webhookinbox.com/) - Like RequestBin but with live updates.
 - [webhook.co](https://www.webhook.co/) - Capture, inspect, and replay inbound webhooks; verifies signatures for 140+ providers. CLI, API, and MCP server.
 - [Webhook.cool](https://webhook.cool/) - Testing tool for receiving and inspecting incoming webhooks.
