@@ -156,6 +156,7 @@ APIs that will make requests to your system about an event.
 - [Xquik](https://xquik.com/) - [docs](https://docs.xquik.com)
 - [Zapier](https://zapier.com/) - [docs](https://zapier.com/developer/documentation/v2/rest-hooks/)
 - [Zipwhip](https://www.zipwhip.com/) - [docs](https://www.zipwhip.com/api/webhooks/webhook)
+- [Zumpo](https://zumpo.io/) - [docs](https://docs.zumpo.io/webhooks) - Signed delivery events for social posts.
 
 ## Incoming
 
