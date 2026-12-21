@@ -212,6 +212,7 @@ Resources for API providers and consumers of webhooks.
 - [rustunnel](https://github.com/joaoh82/rustunnel) - Open-source secure tunnel server in Rust. Forward Stripe/GitHub/Twilio/Slack webhooks to a local handler; capture and replay requests from a dashboard. Self-hosted or managed.
 - [Simplehook](https://simplehook.dev/) - Receive webhooks at a stable URL with one line of code. Works for servers and AI agents.
 - [Snare](https://snare.naptownlabs.dev/) - Webhook tester with live request inspection and forwarding to Slack/Discord.
+- [SpecForge Webhook Replay](https://replay.specforge.dev/) - Cloudflare Workers + D1 webhook signature verifier (Polar/Standard Webhooks, Stripe, GitHub) and SSRF-guarded HTTPS replay sandbox. Companion free browser HMAC verifier and MIT `webhook-verify-edge` package.
 - [Spiderhash](https://spiderhash.io/) - Webhook inspection and debugging workspace for testing inbound events and payload workflows.
 - [SuaveHooks](https://suavehooks.com/) - Capture, inspect & route webhooks (webhooks as a service). Live tail, transforms, and multi-target delivery.
 - [Svix](https://www.svix.com/) - Webhook sending platform (webhooks as a service).
