@@ -87,6 +87,7 @@ APIs that will make requests to your system about an event.
 - [GitHub](https://github.com/) - [docs](https://developer.github.com/webhooks/)
 - [Gogs](https://gogs.io) - [docs](https://gogs.io/docs/features/webhook)
 - [GoSquared](https://gosquared.com) - [docs](https://www.gosquared.com/customer/portal/articles/1996494-webhooks)
+- [Grades.com](https://www.grades.com) - [docs](https://www.grades.com/developers/webhooks)
 - [Groove](https://groovehq.com) - [docs](https://www.groovehq.com/docs/webhooks)
 - [Gumroad](https://gumroad.com) - [docs](https://gumroad.com/webhooks)
 - [HubSpot](http://hubspot.com/) - [docs](http://knowledge.hubspot.com/articles/kcs_article/workflows/how-do-i-use-webhooks-with-hubspot-workflows)
