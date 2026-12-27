@@ -216,6 +216,7 @@ Resources for API providers and consumers of webhooks.
 - [SuaveHooks](https://suavehooks.com/) - Capture, inspect & route webhooks (webhooks as a service). Live tail, transforms, and multi-target delivery.
 - [Svix](https://www.svix.com/) - Webhook sending platform (webhooks as a service).
 - [Svix Playground](https://www.svix.com/play/) - Svix version of RequestBin.
+- [TradeCopierAPI Webhook Signature Tester](https://tradecopierapi.com/tools/webhook-signature-tester/) - Free page to compute and check HMAC SHA-256 signatures over timestamp and body, with the five usual causes of a mismatch.
 - [Ultrahook](http://www.ultrahook.com/) - Receive webhooks on localhost.
 - [Vedika API](https://vedika.io) - Vedic astrology API with webhook support.
 - [WebhookApp](https://webhookapp.com/) - Test, debug, proxy, and replay webhooks.
