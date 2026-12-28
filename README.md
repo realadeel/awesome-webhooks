@@ -218,6 +218,7 @@ Resources for API providers and consumers of webhooks.
 - [Svix Playground](https://www.svix.com/play/) - Svix version of RequestBin.
 - [Ultrahook](http://www.ultrahook.com/) - Receive webhooks on localhost.
 - [Vedika API](https://vedika.io) - Vedic astrology API with webhook support.
+- [webhook-verify](https://github.com/mohmad-dev/webhook-verify) - Zero-dependency webhook signature verification for Stripe, GitHub, Shopify, Slack and Lemon Squeezy using Web Crypto.
 - [WebhookApp](https://webhookapp.com/) - Test, debug, proxy, and replay webhooks.
 - [WebhookInbox](http://webhookinbox.com/) - Like RequestBin but with live updates.
 - [webhook.co](https://www.webhook.co/) - Capture, inspect, and replay inbound webhooks; verifies signatures for 140+ providers. CLI, API, and MCP server.
