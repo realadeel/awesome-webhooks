@@ -211,6 +211,7 @@ Resources for API providers and consumers of webhooks.
 - [REST Hooks](http://resthooks.org/) - A collection of patterns that treat webhooks like subscriptions.
 - [rustunnel](https://github.com/joaoh82/rustunnel) - Open-source secure tunnel server in Rust. Forward Stripe/GitHub/Twilio/Slack webhooks to a local handler; capture and replay requests from a dashboard. Self-hosted or managed.
 - [Simplehook](https://simplehook.dev/) - Receive webhooks at a stable URL with one line of code. Works for servers and AI agents.
+- [Sloppy Stakes restart test](https://sloppystakes.co/edge/tested/jobs/host-an-alert-bot) - A free Python test that shows what happens when a webhook receives an alert, its reply goes missing and the sender restarts.
 - [Snare](https://snare.naptownlabs.dev/) - Webhook tester with live request inspection and forwarding to Slack/Discord.
 - [Spiderhash](https://spiderhash.io/) - Webhook inspection and debugging workspace for testing inbound events and payload workflows.
 - [SuaveHooks](https://suavehooks.com/) - Capture, inspect & route webhooks (webhooks as a service). Live tail, transforms, and multi-target delivery.
