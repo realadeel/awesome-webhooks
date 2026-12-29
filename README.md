@@ -68,6 +68,7 @@ APIs that will make requests to your system about an event.
 - [Context.io](https://context.io/) - [docs](https://context.io/docs/2.0/accounts/webhooks)
 - [Crowdflower](https://crowdflower.com) - [docs](https://success.crowdflower.com/hc/en-us/articles/201856249-CrowdFlower-Webhook-Basics)
 - [Customer.io](http://customer.io) - [docs](https://customer.io/docs/webhooks.html)
+- [DeedArc](https://deedarc.com/webhooks/) - [docs](https://deedarc.com/webhooks/) - Sends signed, versioned deal updates to borrower and lender software, including offers, replies and document requests (HMAC-SHA256 hex signatures and delivery timestamps).
 - [Diffbot](https://diffbot.com) - [docs](https://www.diffbot.com/dev/docs/crawl/)
 - [Doorman](https://doorman.co) - [docs](https://developer.doorman.co/docs/webhooks)
 - [Dropbox](https://dropbox.com/) - [docs](https://www.dropbox.com/developers/reference/webhooks)
