@@ -234,3 +234,4 @@ Resources for API providers and consumers of webhooks.
 - [WebReducer](https://hookreducer.com/) - Inbound webhook queue.
 - [Zeplo](https://www.zeplo.io/) - [docs](https://www.zeplo.io/docs/intro) - Add retry, delay, queue, and schedule to your HTTP requests.
 - [Zurl](http://github.com/fanout/zurl) - HTTP client worker with ZeroMQ interface.
+- [HookGuard](https://github.com/NGrey9/hookguard) - Zero-dependency, local-first webhook signature verifier (7 production schemes), static handler security auditor (SARIF 2.1.0), loopback-only 6-scenario idempotency/chaos runner, and 100% offline browser workbench.
