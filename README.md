@@ -216,6 +216,7 @@ Resources for API providers and consumers of webhooks.
 - [SuaveHooks](https://suavehooks.com/) - Capture, inspect & route webhooks (webhooks as a service). Live tail, transforms, and multi-target delivery.
 - [Svix](https://www.svix.com/) - Webhook sending platform (webhooks as a service).
 - [Svix Playground](https://www.svix.com/play/) - Svix version of RequestBin.
+- [ToolDuck Webhook Bin](https://toolduck.in/mock-api/) - Free, no-signup webhook inspector and mock API sandbox for capturing HTTP payloads and headers, testing responses, and debugging live requests at `api.toolduck.in`.
 - [Ultrahook](http://www.ultrahook.com/) - Receive webhooks on localhost.
 - [Vedika API](https://vedika.io) - Vedic astrology API with webhook support.
 - [WebhookApp](https://webhookapp.com/) - Test, debug, proxy, and replay webhooks.
