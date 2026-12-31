@@ -161,6 +161,7 @@ APIs that will make requests to your system about an event.
 
 APIs that can receive HTTP requests from your system about an event.
 
+- [Hollowbeat](https://hollowbeat.com?utm_source=awesome_webhooks&utm_medium=directory&utm_campaign=integration_listing) - Receives HTTP check-ins from cron jobs and automations and alerts when they are missing or empty.
 - [hookdoo](https://hookdoo.com/) - Scriptable webhook gateway to safely run your custom builds, deploys, and proxy scripts on your servers.
 - [IFTTT](https://ifttt.com/maker) - Automation platform that connects apps and services via webhooks.
 - [Mattermost](https://mattermost.com/incoming-webhooks/) - Open-source messaging platform with incoming webhook support.
