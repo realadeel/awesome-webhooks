@@ -232,5 +232,6 @@ Resources for API providers and consumers of webhooks.
 - [Webhook Studio](https://webhook-studio.com/) - Capture, verify, route, and replay webhooks; learns event schemas from real traffic and generates TypeScript/Zod/JSON-Schema types. Zero-signup endpoints and an MCP server for agents.
 - [Webhook Wizard](https://webhookwizard.com/) - Webhook platform (webhooks as a service).
 - [WebReducer](https://hookreducer.com/) - Inbound webhook queue.
+- [Wehook](https://wehook.io/en/) - Webhook sending platform hosted in France, with signed deliveries, automatic retries, manual replay and a white-label customer portal.
 - [Zeplo](https://www.zeplo.io/) - [docs](https://www.zeplo.io/docs/intro) - Add retry, delay, queue, and schedule to your HTTP requests.
 - [Zurl](http://github.com/fanout/zurl) - HTTP client worker with ZeroMQ interface.
